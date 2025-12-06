@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.poll {
+  background: white;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.option {
+  padding: 8px 12px;
+  margin: 6px 0;
+  background: #eef1f4;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: #dce3ec;
+}
+
+.progress {
+  background: #4CAF50;
+  height: 12px;
+  border-radius: 6px;
+}
